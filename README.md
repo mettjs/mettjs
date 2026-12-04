@@ -1,12 +1,12 @@
-# Hi, I'm Michael 👋
+# Hi, I'm Michael
 
-Data/Database Engineer & Backend Developer based in Santo Domingo, Dominican Republic 🇩🇴
+Data/Database Engineer & Software Developer 🇩🇴
 
-I build efficient, reliable and hyper-optimized data systems. I get a kick out of taking a slow query, a messy pipeline, or a bloated workflow and squeezing every last millisecond out of it. If something can be cleaner, faster, or smarter, I'll probably stay up late trying to make it so.
+I like building efficient, reliable and hyper-optimized systems. Big fan of Open-source tools tailored on replacing/simplifying the lives of developers in general. If I get and idea and apply it and works for myself. I'll probably Open source it here for anyone who needs it.
 
 ---
 
-### 🛠️ What I work with
+### What I work with
 
 **Databases** — MSSQL · PostgreSQL · AzureSQL
 **Languages** — Go · Python · T-SQL · PL/pgSQL
@@ -14,7 +14,7 @@ I build efficient, reliable and hyper-optimized data systems. I get a kick out o
 
 ---
 
-### 🧠 How I think
+### How I think
 
 - I care about **clean code** and clean schemas just as much
 - Big fan of **relational modeling** done right (referential integrity isn't optional)
@@ -25,10 +25,10 @@ I build efficient, reliable and hyper-optimized data systems. I get a kick out o
 
 ---
 
-### 📫 Reach me
+### Reach me
 
-- 📧 [michaelramireza26@gmail.com](mailto:michaelramireza26@gmail.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/michael-ramirez-70697728b)
+- [michaelramireza26@gmail.com](mailto:michaelramireza26@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/michael-ramirez-70697728b)
 
-Feel free to drop by my repos or connect on LinkedIn. Always down to talk shop about databases, query optimization, or backend architecture.
+Feel free to drop by my repos or connect on LinkedIn. Always down to talk.
 
