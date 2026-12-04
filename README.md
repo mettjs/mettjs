@@ -18,8 +18,8 @@ I like building efficient, reliable and hyper-optimized systems. Big fan of Open
 
 - I care about **clean code** and clean schemas just as much
 - Big fan of **relational modeling** done right (referential integrity isn't optional)
-- I like turning vague requirements into systems that *actually* hold up in production
-- Always looking for the bottleneck — storage, indexes, query plans, network, whatever
+- I like turning vague requirements into systems that *actually* hold up
+- Always looking for improvements
 - Pragmatic over dogmatic
 
 
